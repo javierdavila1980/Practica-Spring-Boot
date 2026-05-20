@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Monitor Gamer",
+    "price": 450.1,
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "name": "Audifonos Inalambricos",
+    "price": 19.0,
+    "stock": 25
+  },
+  {
+    "id": 3,
+    "name": "Extensor de Monitor",
+    "price": 26.12,
+    "stock": 23
+  },
+  {
+    "id": 4,
+    "name": "Escritorio para PC",
+    "price": 250.23,
+    "stock": 6
+  }
+]
